@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Krzysztof Nowak Z40_JS</title>
+</head>
+
+<body>
+
+<div style="color:red;font-size:50px;">
+
+<script>
+var x = prompt("podaj argument x=", "");
+var x_now = parseFloat(x);
+
+document.write("czytany argument x = " + x_now + "<br>");
+
+function f_now(x_now) {
+
+    if (x_now >= 1) {
+        return 1;
+    }
+
+    if (x_now >= -2 && x_now < 1) {
+        return x_now * x_now;
+    }
+
+    if (x_now < -2) {
+        return 4;
+    }
+}
+
+var wynik = f_now(x_now);
+
+document.write("f(x) = " + wynik.toFixed(2) + "<br>");
+</script>
+
+</div>
+
+</body>
+</html>

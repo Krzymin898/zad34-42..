@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Krzysztof Nowak Z42_JS</title>
+</head>
+
+<body style="background:silver">
+
+<div style="color:green;font-size:40px;">
+<script>
+
+var imie_now = "Krzysztof";
+var nazw_now = "Nowak";
+var nr_now = 13;
+
+var liczba1_now = imie_now.length;
+var liczba2_now = imie_now.length + 7;
+var liczba3_now = nazw_now.length;
+var liczba4_now = nazw_now.length + 4;
+
+document.write("Krzysztof Nowak nr " + nr_now + "<br><br>");
+
+document.write("liczba1 = " + liczba1_now + "<br>");
+document.write("liczba2 = " + liczba2_now + "<br>");
+document.write("liczba3 = " + liczba3_now + "<br>");
+document.write("liczba4 = " + liczba4_now + "<br><br>");
+
+var opcja1_now = liczba1_now;
+var opcja2_now = liczba3_now + 20;
+var opcja3_now = liczba4_now + 50;
+
+var opcja_now = parseFloat(prompt("Wybierz opcję: " + opcja1_now + ", " + opcja2_now + ", " + opcja3_now, ""));
+
+if (opcja_now == opcja1_now) {
+document.write("<font color=blue size=7>OPCJA 1 - teoria operatorów logicznych</font><br>");
+document.write("<font color=green size=5>&& - i, || - lub, ! - zaprzeczenie</font><br>");
+document.write("<font color=green size=5>Operatory służą do łączenia warunków</font><br>");
+}
+
+if (opcja_now == opcja2_now) {
+var x_now = parseFloat(prompt("Podaj liczbę:", ""));
+if (x_now > liczba3_now && x_now <= liczba4_now) {
+document.write("<font color=green size=6>Liczba należy do przedziału (" + liczba3_now + ";" + liczba4_now + "]</font><br>");
+} else {
+document.write("<font color=red size=6>Liczba nie należy do przedziału</font><br>");
+}
+}
+
+if (opcja_now == opcja3_now) {
+var y_now = parseFloat(prompt("Podaj liczbę:", ""));
+if (y_now < liczba1_now || y_now >= liczba2_now) {
+document.write("<font color=green size=6>Liczba należy do (-∞," + liczba1_now + ") lub [" + liczba2_now + ",∞)</font><br>");
+} else {
+document.write("<font color=red size=6>Liczba nie należy do przedziału</font><br>");
+}
+}
+
+if (opcja_now != opcja1_now && opcja_now != opcja2_now && opcja_now != opcja3_now) {
+document.write("<font color=red size=7>Nie ma takiej opcji</font><br>");
+}
+
+</script>
+</div>
+
+</body>
+</html>
